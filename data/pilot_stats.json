@@ -1,0 +1,51 @@
+{
+  "generated_at_utc": "2026-12-03T04:43:06+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.7,
+  "base_seed": 1,
+  "difficulty_mode": "mix",
+  "tasks_total": 9,
+  "k_per_task": 3,
+  "rollouts_total": 27,
+  "api_errors": 0,
+  "v1_passed": 16,
+  "v2_passed": 9,
+  "v1_false_positives_caught_by_v2": 7,
+  "v2_pass_rate": 0.3333,
+  "accepted_after_dedupe": 6,
+  "dedupe_removed": 3,
+  "tasks_with_at_least_one_pass": 4,
+  "tasks_with_both_pass_and_fail": 3,
+  "tasks_all_pass": 1,
+  "tasks_all_fail": 5,
+  "dpo_pairs_count": 3,
+  "rejected_total": 18,
+  "rejected_samples_saved": 10,
+  "fail_reasons_breakdown": {
+    "capacity_exceeded": 10,
+    "no_overlap_violated": 4,
+    "disallowed_slot": 4
+  },
+  "by_difficulty": {
+    "medium": {
+      "tasks": 4,
+      "rollouts": 12,
+      "v1_pass": 7,
+      "v2_pass": 4
+    },
+    "hard": {
+      "tasks": 3,
+      "rollouts": 9,
+      "v1_pass": 3,
+      "v2_pass": 0
+    },
+    "easy": {
+      "tasks": 2,
+      "rollouts": 6,
+      "v1_pass": 6,
+      "v2_pass": 5
+    }
+  },
+  "total_prompt_tokens": 19344,
+  "total_completion_tokens": 6393
+}

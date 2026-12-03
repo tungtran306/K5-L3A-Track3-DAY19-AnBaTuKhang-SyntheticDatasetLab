@@ -1,3 +1,9 @@
-.DS_Store
+﻿.DS_Store
 __pycache__/
 .env
+.venv/
+*.pyc
+.pytest_cache/
+data/raw_cache/
+*.tmp
+
